@@ -1,0 +1,25 @@
+.tagline-container {
+  margin-bottom: 30px;
+}
+
+.tagline-title {
+  font-size: 2rem;
+  font-weight: 800;
+  margin: 0 0 8px 0;
+  letter-spacing: -0.025em;
+}
+
+.tagline-subtitle {
+  color: var(--text-muted);
+  font-size: 1rem;
+  margin: 0;
+  max-width: 600px;
+}
+
+.tagline-divider {
+  height: 4px;
+  width: 60px;
+  background-color: var(--accent-green);
+  margin-top: 15px;
+  border-radius: 2px;
+}
