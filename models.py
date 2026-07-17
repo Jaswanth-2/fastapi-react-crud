@@ -6,6 +6,7 @@ class departments(BaseModel):
     salary:float
     dep:str
 
+    
     # def __init__(self,id:int , name:str,salary:float,dep:str):
     #     self.id=id
     #     self.name=name
